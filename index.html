@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanmay Chinchore | Portfolio</title>
+    <!-- Preconnect for faster font loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <!-- Background Elements -->
+    <div class="bg-gradient"></div>
+    <div class="bg-grid"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-content">
+            <a href="#" class="logo">tpc<span class="dot">.</span></a>
+            
+            <div class="nav-right">
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#home" onclick="closeMenu()">Home</a></li>
+                    <li><a href="#about" onclick="closeMenu()">Expertise</a></li>
+                    <li><a href="#projects" onclick="closeMenu()">Projects</a></li>
+                    <li><a href="#history" onclick="closeMenu()">Journey</a></li>
+                    <li><a href="#contact" onclick="closeMenu()">Connect</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <a href="/path-to-your-resume.pdf" download class="btn-resume">
+                        Resume
+                    </a>
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                        <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                        <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                    </button>
+                    
+                    <div class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home">
+        <div class="container hero-container">
+            <div class="hero-text reveal">
+                <div class="badge">Based in India</div>
+                <h1>Tanmay<br>Chinchore</h1>
+                <p class="subtitle">
+                    Bridging the gap between <strong>Hardware</strong> and <strong>Intelligence</strong>.
+                    <br>3rd Year B.Tech in E&TC Engineering.
+                </p>
+            </div>
+            
+            <div class="hero-visual reveal delay-1">
+                <div class="image-frame">
+                    <img src="https://api.dicebear.com/9.x/avataaars/svg?seed=Tanmay&backgroundColor=ff6b00&clothing=blazerAndShirt" alt="Tanmay Chinchore" class="profile-img">
+                </div>
+                <!-- Decorative Elements -->
+                <div class="stat-card float-1">
+                    <span class="stat-num">3+</span>
+                    <span class="stat-label">Years Coding</span>
+                </div>
+                <div class="stat-card float-2">
+                    <span class="stat-icon">⚡</span>
+                    <span class="stat-label">Fast Learner</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section id="about">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Technical Expertise</h2>
+                <p>My toolkit allows me to build efficient algorithms and insightful data models.</p>
+            </div>
+            
+            <div class="expertise-grid">
+                <div class="expertise-card reveal">
+                    <div class="icon-box">🐍</div>
+                    <h3>Python</h3>
+                    <p>Advanced proficiency in Python for Data Science, Automation, and Backend logic.</p>
+                </div>
+                <div class="expertise-card reveal delay-1">
+                    <div class="icon-box">🧠</div>
+                    <h3>Machine Learning</h3>
+                    <p>Building predictive models, neural networks, and deploying intelligent solutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Selected Works</h2>
+                <p>A showcase of my recent technical endeavors.</p>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card reveal">
+                    <div class="card-image">
+                        <!-- Placeholder image for Travel/Map -->
+                        <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?q=80&w=1000&auto=format&fit=crop" alt="Superguide AI Interface">
+                        <div class="card-overlay">
+                            <a href="#" class="btn-view">View Case Study</a>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-meta">IBM Watsonx</div>
+                        <h3>Superguide AI</h3>
+                        <p>An intelligent trip planner that generates personalized travel itineraries based on user preferences and constraints.</p>
+                        <div class="tech-stack">
+                            <span>Python</span>
+                            <span>AI</span>
+                            <span>API</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card reveal delay-1">
+                    <div class="card-image">
+                        <!-- Placeholder image for Agriculture/Growth -->
+                        <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?q=80&w=1000&auto=format&fit=crop" alt="Fertilizer Prediction Model">
+                        <div class="card-overlay">
+                            <a href="#" class="btn-view">View Case Study</a>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-meta">Machine Learning</div>
+                        <h3>Fertilizer Predictor</h3>
+                        <p>A deployed ML model achieving high accuracy in predicting optimal fertilizer quantities for various crop types.</p>
+                        <div class="tech-stack">
+                            <span>Scikit-Learn</span>
+                            <span>Flask</span>
+                            <span>Data Analysis</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Journey Section -->
+    <section id="history">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>My Journey</h2>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-line"></div>
+                
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="date">2023 - Present</span>
+                        <h3>B.Tech in E&TC</h3>
+                        <h4>3rd Year Student</h4>
+                        <p>Specializing in electronics while diving deep into Machine Learning and Data Structures electives.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="date">2021 - 2023</span>
+                        <h3>Higher Secondary</h3>
+                        <h4>Science Stream</h4>
+                        <p>Built a rigorous foundation in Mathematics, Physics, and Computer Science fundamentals.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="date">2021</span>
+                        <h3>Secondary School</h3>
+                        <h4>Education</h4>
+                        <p>Early development of interest in STEM subjects and programming logic.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Connect Section -->
+    <section id="contact">
+        <div class="container contact-container">
+            <div class="contact-box reveal">
+                <h2>Let's Connect</h2>
+                <p>I'm always open to discussing new projects, ideas, or opportunities.</p>
+                
+                <a href="mailto:tanmaychinchore08@gmail.com" class="email-link">
+                    tanmaychinchore08@gmail.com
+                </a>
+                
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/tpc08" target="_blank" rel="noopener noreferrer" class="social-btn">
+                        LinkedIn
+                    </a>
+                    <a href="https://github.com/t-p-c-8" target="_blank" rel="noopener noreferrer" class="social-btn">
+                        GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Tanmay Chinchore. Crafted with code.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
